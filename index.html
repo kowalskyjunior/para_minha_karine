@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para minha Honey</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: radial-gradient(circle at top, #3b0066, #1a002d, #000);
+      color: #f3eaff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.3em;
+      margin: 0;
+      color: #d4b5ff;
+      text-shadow: 0px 0px 12px #6a0dad;
+    }
+
+    #contador {
+      font-size: 1.2em;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #bfa8ff;
+    }
+
+    /* Carta estilo romântico */
+    .carta {
+      margin: 40px auto;
+      max-width: 800px;
+      font-size: 1.25em;
+      line-height: 1.9;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(160, 90, 255, 0.3);
+      font-style: italic;
+      white-space: pre-line;
+      text-align: left;
+      position: relative;
+    }
+
+    /* Polaroids */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      padding: 40px;
+      justify-items: center;
+    }
+
+    .polaroid {
+      background: #fff;
+      padding: 10px 10px 25px;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      width: 220px;
+      height: 100%;
+      transition: transform 0.3s ease-in-out;
+      transform: rotate(-2deg);
+      cursor: pointer;
+    }
+
+    .polaroid:nth-child(even) {
+      transform: rotate(2deg);
+    }
+
+    .polaroid img {
+      width: 100%;
+      border-radius: 5px;
+      display: block;
+    }
+
+    .polaroid:hover {
+      transform: scale(1.05) rotate(0deg);
+      z-index: 5;
+    }
+
+    .legenda {
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #333;
+      font-style: italic;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      font-size: 0.9em;
+      color: #bfa8ff;
+    }
+
+    /* Corações caindo */
+    .coracao {
+      position: fixed;
+      top: -10px;
+      font-size: 22px;
+      animation: cair linear forwards;
+      color: #c39dff;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    @keyframes cair {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.7em;
+      }
+      .carta {
+        font-size: 1em;
+        padding: 20px;
+      }
+      #contador {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💜 FELIZ NOSSO DIA 02! 💜</h1>
+  </header>
+
+  <section class="carta" id="carta">
+    Minha Karine,
+
+    Desde o primeiro dia em que te vi, o seu jeito de ser me ganhou de uma maneira muito especial, e desde então vivemos momentos cheios de parceria e muito amor. Sei que viemos de mundos completamente diferentes, ainda bem que o nosso gosto musical e, de certa forma, a maneira como vemos o mundo são parecidos. Mas, sinceramente, me pego pensando… cara, como a história de que os opostos se atraem é real!
+
+    Perdão pelas vezes em que tiro sua paciência com meu jeito mais tranquilo de ser kkkk. Inconscientemente, você me faz um homem melhor, com seus conselhos, suas críticas e até com os puxões de orelha que às vezes preciso tomar. Esses são fatores que me fazem ser completamente apaixonado por você. Ver você além de namorada: você é minha companheira, minha melhor amiga e parceira na qual quero compartilhar minha vida.
+
+    Eu acredito naquela ideia de ser a pessoa certa para a pessoa certa. E você, amor, é exatamente isso para mim. Você ocupa minha mente desde a hora em que acordo até a hora em que vou dormir e, às vezes, até aparece nos meus sonhos kkkk.
+
+    Você é minha melhor amiga, minha parceira em tudo, a pessoa que caminha comigo em todos os momentos. Não é brincadeira quando digo que agradeço a Deus todos os dias por ter colocado você na minha vida.
+
+    Sem dúvidas, você é uma das razões pelas quais eu levanto todos os dias, me esforço para ser alguém melhor e para conquistar um grande futuro ao seu lado.
+
+    Eu te amo. Obrigado por existir e por me fazer tão feliz! 💜✨
+  </section>
+
+  <section class="galeria">
+    <div class="polaroid">
+      <img src="./Gemini_Generated_Image_nhuqw8nhuqw8nhuq.png" alt="Foto 1">
+      <div class="legenda">Um dos meus sonhos ✨</div>
+    </div>
+    <div class="polaroid">
+      <img src="./WhatsApp Image 2025-09-15 at 20.03.01.jpeg" alt="Foto 2">
+      <div class="legenda">A leveza que você me traz 💫</div>
+    </div>
+    <div class="polaroid">
+      <img src="./WhatsApp Image 2025-10-02 at 23.13.11.jpeg" alt="Foto 3">
+      <div class="legenda">Nosso primeiro encontro a sós 💫</div>
+    </div>
+    <div class="polaroid">
+      <img src="./WhatsApp Image 2025-10-02 at 23.10.56.jpeg" alt="Foto 4">
+      <div class="legenda">Minha musa ❤️</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito com muito amor para minha amada Karine Micaely⭐</p>
+  </footer>
+
+  <script>
+    // Contador de segundos juntos
+    const dataInicio = new Date("2023-06-15T00:00:00");
+
+    function atualizarContador() {
+      const agora = new Date();
+      const segundos = Math.floor((agora - dataInicio) / 1000);
+      document.getElementById("contador").innerText = 
+        `Já se passaram ${segundos.toLocaleString("pt-BR")} segundos desde que nossas estrelas se alinharam. ⏳💜`;
+    }
+
+    setInterval(atualizarContador, 1000);
+    atualizarContador();
+
+    // Corações caindo
+    function criarCoracao() {
+      const coracao = document.createElement("div");
+      coracao.classList.add("coracao");
+      coracao.innerText = "💜";
+      coracao.style.left = Math.random() * 100 + "vw";
+      coracao.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(coracao);
+      setTimeout(() => { coracao.remove(); }, 5000);
+    }
+
+    setInterval(criarCoracao, 600);
+  </script>
+
+  <audio autoplay loop>
+  <source src="./Fontaines D.C. - I Love You (Official Video) - Fontaines DC (youtube).mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
